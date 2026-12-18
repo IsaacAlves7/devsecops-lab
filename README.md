@@ -2,6 +2,10 @@
 
 My study and practice lab to learn DevSecOps.
 
+<img width="720" height="1600" alt="Screenshot_20220823-150533_LinkedIn" src="https://github.com/user-attachments/assets/da2c3e5e-879a-4f2c-b0fe-125569f96d37" />
+
+<img width="720" height="1090" alt="Screenshot_20220823-150539_LinkedIn" src="https://github.com/user-attachments/assets/b6e869b5-2214-4d58-9d10-f7e9829da2e3" />
+
 ## 📚 Study Topics
 
 - 🐧 Linux
